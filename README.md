@@ -1,114 +1,62 @@
-<div align="center">
+<div align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Ruan Lopes — Software Developer in Progress">
+</picture><br><p>
+  <a href="https://github.com/lopessdev7">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-github-dark.svg">
+      <img src="assets/chip-github-light.svg" height="44" alt="GitHub">
+    </picture>
+  </a>  <a href="https://lopessdev7.github.io/meu-site/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-site-dark.svg">
+      <img src="assets/chip-site-light.svg" height="44" alt="Meu Site">
+    </picture>
+  </a>  <a href="mailto:ruanlopesbarbalho@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-email-dark.svg">
+      <img src="assets/chip-email-light.svg" height="44" alt="Email">
+    </picture>
+  </a>
+</p></div>About
 
-# Ruan Lopes
+Estudante de Análise e Desenvolvimento de Sistemas, construindo experiência através de projetos reais.
 
-### Desenvolvedor em formação • Análise e Desenvolvimento de Sistemas
+💻 Desenvolvimento Web — interfaces, sistemas e aplicações para projetos reais.
+🚀 SaaS & Sistemas de Gestão — dashboards, autenticação, banco de dados e módulos administrativos.
+🧩 Soluções digitais — sites, catálogos, landing pages e sistemas personalizados.
+📚 Aprendizado contínuo — React, TypeScript, Supabase, PostgreSQL e Python.
 
-**Construindo sistemas web, SaaS e soluções digitais para transformar ideias em produtos reais.**
+What I build
 
-</div>
+Web Applications
+"React" "TypeScript" "JavaScript" "HTML" "CSS"
 
----
+SaaS & Management Systems
+"Dashboards" "Authentication" "Database" "Management Systems"
 
-## About
+Digital Solutions
+"Websites" "Landing Pages" "Catalogs" "UI/UX"
 
-🎓 **Análise e Desenvolvimento de Sistemas** — estudante e desenvolvedor em formação.
+Featured Projects
 
-💻 **Desenvolvimento Web** — criando interfaces, sistemas e aplicações para projetos reais.
+🍔 MM Lanchonete
+Catálogo digital e sistema web para pedidos.
 
-🚀 **SaaS & Sistemas de Gestão** — desenvolvendo soluções com dashboards, autenticação, banco de dados e módulos administrativos.
+🏢 RM Gestão
+Sistema SaaS de gestão empresarial.
 
-🧩 **Projetos reais** — transformando necessidades de empresas e negócios em soluções digitais funcionais.
+🏥 Clínica Vivace
+Sistema web para atendimento e agendamentos.
 
-📚 **Sempre aprendendo** — atualmente aprofundando conhecimentos em React, TypeScript, Supabase, PostgreSQL e Python.
+🌐 Web Projects
+Sites, landing pages e soluções personalizadas para empresas e negócios.
 
----
+<br><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Core Stack">
+</picture>---
 
-## What I build
+Currently: estudando ADS · evoluindo em React e TypeScript · desenvolvendo sistemas SaaS · trabalhando com Supabase e PostgreSQL · estudando Python e IA.
 
-### 🌐 Web Applications
-
-Interfaces modernas, responsivas e funcionais para empresas, negócios e projetos digitais.
-
-`React` `TypeScript` `JavaScript` `HTML` `CSS`
-
-### 🏢 SaaS & Management Systems
-
-Sistemas de gestão com dashboards, produtos, estoque, clientes, vendas, financeiro e outros módulos.
-
-`React` `TypeScript` `Supabase` `PostgreSQL`
-
-### ⚙️ Digital Solutions
-
-Sites, landing pages, catálogos digitais e sistemas personalizados desenvolvidos de acordo com a necessidade de cada projeto.
-
-`Web` `UI/UX` `Vercel`
-
----
-
-## Core Stack
-
-**Frontend**
-
-`React` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS`
-
-**Backend & Data**
-
-`Supabase` `PostgreSQL`
-
-**Tools**
-
-`Git` `GitHub` `Vercel` `Figma`
-
-**Currently learning**
-
-`Python` `Software Architecture` `AI`
-
----
-
-## Featured Projects
-
-### 🏢 RM Gestão
-
-Sistema SaaS de gestão empresarial desenvolvido para centralizar operações de pequenos e médios negócios.
-
-`React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS`
-
----
-
-### 🍔 MM Lanchonete
-
-Sistema web para lanchonete com catálogo digital, produtos, categorias e experiência de pedidos.
-
-`JavaScript` `HTML` `CSS` `Vercel`
-
----
-
-### 🏥 Clínica Vivace
-
-Sistema web voltado para organização de atendimento e agendamentos, com foco em simplicidade e experiência do usuário.
-
-`Web` `UI/UX` `Supabase`
-
----
-
-### 🌐 Web Projects
-
-Desenvolvimento de sites, landing pages, catálogos digitais e soluções personalizadas para empresas e negócios locais.
-
-`HTML` `CSS` `JavaScript` `React`
-
----
-
-## Currently
-
-```text
-→ Estudando Análise e Desenvolvimento de Sistemas
-→ Evoluindo em React e TypeScript
-→ Desenvolvendo sistemas SaaS
-→ Trabalhando com Supabase e PostgreSQL
-→ Criando projetos para empresas reais
-→ Estudando Python
-→ Explorando Inteligência Artificial
-
-Status: Building...
+«Transformando ideias em soluções digitais.»
