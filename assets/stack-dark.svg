@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170">
+<rect width="1200" height="170" rx="16" fill="#0d120f" stroke="#2a352b"/>
+<text x="45" y="45" fill="#9cff78" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">CORE STACK</text>
+<text x="45" y="78" fill="#e5ece2" font-family="monospace" font-size="17">Frontend</text>
+<text x="45" y="105" fill="#aeb8ad" font-family="monospace" font-size="16">React • TypeScript • JavaScript • HTML • CSS • Tailwind</text>
+<text x="650" y="78" fill="#e5ece2" font-family="monospace" font-size="17">Backend &amp; Data</text>
+<text x="650" y="105" fill="#aeb8ad" font-family="monospace" font-size="16">Supabase • PostgreSQL</text>
+<text x="45" y="143" fill="#e5ece2" font-family="monospace" font-size="17">Tools</text>
+<text x="650" y="143" fill="#e5ece2" font-family="monospace" font-size="17">Learning: Python • Architecture • AI</text>
+</svg>
