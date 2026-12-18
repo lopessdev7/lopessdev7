@@ -1,62 +1,19 @@
-<div align="center"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Ruan Lopes — Software Developer in Progress">
-</picture><br><p>
-  <a href="https://github.com/lopessdev7">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-github-dark.svg">
-      <img src="assets/chip-github-light.svg" height="44" alt="GitHub">
-    </picture>
-  </a>  <a href="https://lopessdev7.github.io/meu-site/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-site-dark.svg">
-      <img src="assets/chip-site-light.svg" height="44" alt="Meu Site">
-    </picture>
-  </a>  <a href="mailto:ruanlopesbarbalho@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/chip-email-dark.svg">
-      <img src="assets/chip-email-light.svg" height="44" alt="Email">
-    </picture>
-  </a>
-</p></div>About
+### Full Stack Developer · RM Digital
 
-Estudante de Análise e Desenvolvimento de Sistemas, construindo experiência através de projetos reais.
+🎓 Graduando em Análise e Desenvolvimento de Sistemas na UniFG (Guanambi-BA)
+💻 Construo sites, catálogos digitais, sistemas de gestão e automações de WhatsApp para negócios reais
+📲 Instagram [@ruanl.dsgn](https://www.instagram.com/ruanl.dsgn) · LinkedIn [Ruan Lopes Barbalho](https://www.linkedin.com/in/ruan-lopes-barbalho)
+🌐 Portfólio: [ruanlopes.vercel.app](https://ruanlopes.vercel.app)
 
-💻 Desenvolvimento Web — interfaces, sistemas e aplicações para projetos reais.
-🚀 SaaS & Sistemas de Gestão — dashboards, autenticação, banco de dados e módulos administrativos.
-🧩 Soluções digitais — sites, catálogos, landing pages e sistemas personalizados.
-📚 Aprendizado contínuo — React, TypeScript, Supabase, PostgreSQL e Python.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-What I build
-
-Web Applications
-"React" "TypeScript" "JavaScript" "HTML" "CSS"
-
-SaaS & Management Systems
-"Dashboards" "Authentication" "Database" "Management Systems"
-
-Digital Solutions
-"Websites" "Landing Pages" "Catalogs" "UI/UX"
-
-Featured Projects
-
-🍔 MM Lanchonete
-Catálogo digital e sistema web para pedidos.
-
-🏢 RM Gestão
-Sistema SaaS de gestão empresarial.
-
-🏥 Clínica Vivace
-Sistema web para atendimento e agendamentos.
-
-🌐 Web Projects
-Sites, landing pages e soluções personalizadas para empresas e negócios.
-
-<br><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Core Stack">
-</picture>---
-
-Currently: estudando ADS · evoluindo em React e TypeScript · desenvolvendo sistemas SaaS · trabalhando com Supabase e PostgreSQL · estudando Python e IA.
-
-«Transformando ideias em soluções digitais.»
+> Sistemas em produção para farmácia/laboratório, restaurante, escola e varejo — do site ao painel, com automação oficial de WhatsApp.
